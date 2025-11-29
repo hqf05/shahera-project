@@ -1,0 +1,29 @@
+{
+  "HomePage": {
+    "nav": {
+      "home": "الرئيسية",
+      "homeTitle" : "home",
+      "skincare": "العناية بالبشرة",
+      "skinTitle" :"skin",
+      "face": "الوجه",
+      "moisturizers": "المرطبات",
+      "sunscreen": "واقي الشمس",
+      "serums": "الأمصال",
+      "makeup": "المكياج",
+      "foundation": "كريم الأساس",
+      "lipstick": "أحمر الشفاه",
+      "eyeshadow": "ظلال العيون",
+      "mascara": "الماسكارا",
+      "haircare" : "العناية بالشعر",
+      "haircaretitle" : "hair",
+      "hairdresser" : "تصفيف الشعر"
+    },
+    
+    "auth": {
+      "login": "تسجيل دخول"
+    },
+    "search": {
+      "placeholder": "ابحث هنا..."
+    }
+  }
+}

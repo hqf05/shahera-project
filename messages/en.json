@@ -1,0 +1,23 @@
+{
+  "HomePage": {
+    "nav": {
+      "home": "Home",
+      "skincare": "Skincare",
+      "face": "Face",
+      "moisturizers": "Moisturizers",
+      "sunscreen": "Sunscreen",
+      "serums": "Serums",
+      "makeup": "Makeup",
+      "foundation": "Foundation",
+      "lipstick": "Lipstick",
+      "eyeshadow": "Eyeshadow",
+      "mascara": "Mascara"
+    },
+    "auth": {
+      "login": "Login"
+    },
+    "search": {
+      "placeholder": "Search here..."
+    }
+  }
+}
